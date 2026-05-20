@@ -1,0 +1,13 @@
+﻿# Flutter
+.dart_tool/
+.packages
+build/
+*.iml
+*.lock
+*.log
+.idea/
+android/.gradle/
+android/app/build/
+ios/Pods/
+ios/.symlinks/
+pubspec.lock
